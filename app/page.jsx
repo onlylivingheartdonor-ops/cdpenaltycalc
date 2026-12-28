@@ -109,9 +109,9 @@ export default function Page() {
         <div className="cd-card">
           <p className="cd-section-title">How this calculator works</p>
           <div className="cd-prose">
-            <p>This calculator uses standard bank formulas to estimate your early withdrawal penalty. It first calculates how much interest you've earned so far using simple monthly compounding. Then it applies the penalty based on your selected method: standard bank penalties (3 months for CDs beyond halfway, 6 months before halfway), the former federal minimum (30 days), or a custom dollar amount you specify.</p>
+            <p>This calculator uses a common interest-penalty formula to estimate your early withdrawal penalty. It first calculates how much interest you've earned so far using simple monthly compounding. Then it applies the penalty based on your selected method: a standard penalty (3 months for CDs beyond halfway, 6 months before halfway), the former federal minimum (30 days), or a custom dollar amount you specify.</p>
             <p>The net proceeds shown is what you would actually walk away with after the penalty — your original deposit plus any interest earned minus the penalty. If the penalty exceeds your earned interest, you'll lose a portion of your original principal. This is the real cost of breaking a CD, and knowing it upfront helps you make better decisions.</p>
-            <p>The calculator uses the banking industry standard formula: (principal + accrued interest) × (monthly interest rate) × (penalty months). This matches how most major banks — including Chase, Bank of America, Wells Fargo, and online banks like Ally and Marcus — calculate their early withdrawal penalties.</p>
+            <p>The penalty formula is: (principal + accrued interest) × (monthly interest rate) × (penalty months). Banks set their own penalty rules, so check your deposit agreement for the terms that apply to you.</p>
           </div>
           <div className="cd-info-grid">
             <div className="cd-info-item">
@@ -195,6 +195,8 @@ export default function Page() {
             <a href="/privacy" style={{ color: "#888" }}>Privacy Policy</a> and{" "}
             <a href="/terms" style={{ color: "#888" }}>Terms of Service</a>.
             <div className="cd-footer-links">
+              <a href="/about">About</a>
+              <a href="/contact">Contact</a>
               <a href="/privacy">Privacy Policy</a>
               <a href="/terms">Terms of Service</a>
               <a href="https://moneywisecalculator.com">MoneyWise Calculator</a>

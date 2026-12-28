@@ -34,7 +34,7 @@ export default function TermsPage() {
       <section style={{ marginBottom: "2rem" }}>
         <h2 style={{ fontSize: "1rem", fontWeight: "600", marginBottom: ".75rem" }}>Accuracy of results</h2>
         <p style={{ fontSize: "13px", lineHeight: "1.8", color: "#444" }}>
-          The calculations produced by this tool are based on standard banking formulas and the values you enter. Results are provided for informational and educational purposes only. They are estimates, not guarantees.
+          The calculations produced by this tool are based on a common interest-penalty formula and the values you enter. Results are provided for informational and educational purposes only. They are estimates, not guarantees.
         </p>
         <p style={{ fontSize: "13px", lineHeight: "1.8", color: "#444", marginTop: ".75rem" }}>
           Penalty structures vary significantly between financial institutions. Some banks use different formulas, apply minimum penalty amounts, or have special provisions for certain account types. Always consult your specific CD's deposit agreement or contact your bank directly before making a withdrawal decision.
@@ -85,7 +85,7 @@ export default function TermsPage() {
       <section style={{ marginBottom: "2rem" }}>
         <h2 style={{ fontSize: "1rem", fontWeight: "600", marginBottom: ".75rem" }}>Third-party services and advertising</h2>
         <p style={{ fontSize: "13px", lineHeight: "1.8", color: "#444" }}>
-          This site displays advertisements through Google AdSense and uses Google Analytics for traffic measurement. Your interaction with these services is governed by Google's own terms of service and privacy policies. We are not responsible for the content of third-party advertisements or the practices of third-party services.
+          This site displays advertisements through Google AdSense and uses Cloudflare Web Analytics for traffic measurement. Your interaction with these services is governed by Google's own terms of service and privacy policies. We are not responsible for the content of third-party advertisements or the practices of third-party services.
         </p>
       </section>
 

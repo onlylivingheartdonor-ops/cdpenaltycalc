@@ -1,6 +1,6 @@
 export const metadata = {
   title: "Privacy Policy | CD Penalty Calculator",
-  description: "Privacy policy for CD Penalty Calculator. Learn how we handle data, cookies, and third-party services including Google AdSense and Google Analytics.",
+  description: "Privacy policy for CD Penalty Calculator. Learn how we handle data, cookies, and third-party services including Google AdSense and Cloudflare Web Analytics.",
   robots: { index: true, follow: true },
 };
 
@@ -12,7 +12,7 @@ export default function PrivacyPage() {
       </p>
 
       <h1 style={{ fontFamily: "Georgia, serif", fontSize: "2rem", marginBottom: ".5rem" }}>Privacy Policy</h1>
-      <p style={{ fontSize: "12px", color: "#888", marginBottom: "2rem" }}>Last updated: May 19, 2026</p>
+      <p style={{ fontSize: "12px", color: "#888", marginBottom: "2rem" }}>Last updated: December 28, 2026</p>
 
       <section style={{ marginBottom: "2rem" }}>
         <h2 style={{ fontSize: "1rem", fontWeight: "600", marginBottom: ".75rem" }}>About this site</h2>
@@ -31,10 +31,9 @@ export default function PrivacyPage() {
       <section style={{ marginBottom: "2rem" }}>
         <h2 style={{ fontSize: "1rem", fontWeight: "600", marginBottom: ".75rem" }}>Cookies</h2>
         <p style={{ fontSize: "13px", lineHeight: "1.8", color: "#444" }}>
-          This site uses cookies. Cookies are small text files stored on your device by your browser. We use cookies for the following purposes:
+          This site uses cookies. Cookies are small text files stored on your device by your browser. Cookies are used here for the following purpose:
         </p>
         <ul style={{ fontSize: "13px", lineHeight: "1.9", color: "#444", paddingLeft: "1.5rem", marginTop: ".75rem" }}>
-          <li><strong>Analytics cookies</strong> -- placed by Google Analytics to help us understand how visitors use the site (pages visited, time on site, general geographic region). This data is aggregated and anonymous.</li>
           <li><strong>Advertising cookies</strong> -- placed by Google AdSense to serve relevant advertisements. These cookies may track your browsing across websites to show you ads that match your interests.</li>
         </ul>
         <p style={{ fontSize: "13px", lineHeight: "1.8", color: "#444", marginTop: ".75rem" }}>
@@ -56,13 +55,9 @@ export default function PrivacyPage() {
       </section>
 
       <section style={{ marginBottom: "2rem" }}>
-        <h2 style={{ fontSize: "1rem", fontWeight: "600", marginBottom: ".75rem" }}>Google Analytics</h2>
+        <h2 style={{ fontSize: "1rem", fontWeight: "600", marginBottom: ".75rem" }}>Cloudflare Web Analytics</h2>
         <p style={{ fontSize: "13px", lineHeight: "1.8", color: "#444" }}>
-          This site uses Google Analytics to collect anonymous information about how visitors use the site. Google Analytics collects information such as how often users visit the site, what pages they visit, and what other sites they used prior to visiting. We use this information to improve the site. Google Analytics collects only the IP address assigned to you on the date you visit, not your name or other personally identifying information.
-        </p>
-        <p style={{ fontSize: "13px", lineHeight: "1.8", color: "#444", marginTop: ".75rem" }}>
-          You can prevent Google Analytics from recognizing you on return visits by disabling cookies in your browser, or by installing the{" "}
-          <a href="https://tools.google.com/dlpage/gaoptout" style={{ color: "#0891b2" }} target="_blank" rel="noopener noreferrer">Google Analytics Opt-out Browser Add-on</a>.
+          This site uses Cloudflare Web Analytics to count visits and see which pages are used. It reports totals such as page views, referring sites, general location and browser type. According to Cloudflare, it does not use cookies to track visitors.
         </p>
       </section>
 
@@ -76,7 +71,7 @@ export default function PrivacyPage() {
       <section style={{ marginBottom: "2rem" }}>
         <h2 style={{ fontSize: "1rem", fontWeight: "600", marginBottom: ".75rem" }}>Your rights</h2>
         <p style={{ fontSize: "13px", lineHeight: "1.8", color: "#444" }}>
-          Because we do not collect personal information directly, we do not hold personal data that can be accessed, corrected, or deleted on request. For data held by Google through AdSense or Analytics, you can manage your preferences through{" "}
+          Because we do not collect personal information directly, we do not hold personal data that can be accessed, corrected, or deleted on request. For data held by Google through AdSense, you can manage your preferences through{" "}
           <a href="https://myaccount.google.com" style={{ color: "#0891b2" }} target="_blank" rel="noopener noreferrer">Google Account settings</a>.
         </p>
       </section>
