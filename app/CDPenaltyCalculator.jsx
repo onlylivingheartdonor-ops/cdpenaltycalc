@@ -10,13 +10,25 @@ export default function CDPenaltyCalculator() {
   const [penaltyType, setPenaltyType] = useState("standard")
   const [customPenalty, setCustomPenalty] = useState("")
   const [results, setResults] = useState(null)
+  const [error, setError] = useState("")
 
   const calculate = () => {
     const principal = parseFloat(deposit)
     const term = parseFloat(termMonths)
     const rate = parseFloat(interestRate) / 100
     const elapsed = parseFloat(monthsElapsed)
-    if (!principal || !term || !rate || !elapsed || elapsed > term) return
+    let problem = ""
+    if (!(principal > 0)) problem = "Enter a deposit amount greater than 0."
+    else if (!(term > 0)) problem = "Enter the CD term in months."
+    else if (!(rate > 0)) problem = "Enter the interest rate."
+    else if (!(elapsed > 0)) problem = "Enter months already held (more than 0)."
+    else if (elapsed > term) problem = "Months already held can't be longer than the CD term."
+
+    setError(problem)
+    if (problem) {
+      setResults(null)
+      return
+    }
     
     const monthlyRate = rate / 12
     const interestEarned = principal * monthlyRate * elapsed
@@ -76,7 +88,7 @@ export default function CDPenaltyCalculator() {
               className="cd-input" 
               type="number" 
               step="0.01" 
-              placeholder="4.5" 
+              placeholder="e.g. 4.5" 
               value={interestRate} 
               onChange={e => setInterestRate(e.target.value)} 
             />
@@ -128,6 +140,10 @@ export default function CDPenaltyCalculator() {
       <button className="cd-calc-btn" onClick={calculate}>
         Calculate penalty →
       </button>
+
+      {error && (
+        <p role="alert" style={{ color: "#b91c1c", fontSize: "13px", marginTop: ".75rem" }}>{error}</p>
+      )}
 
       {results && (
         <div className="cd-results">

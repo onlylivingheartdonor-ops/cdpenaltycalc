@@ -61,7 +61,7 @@ const staticCss = `
 const FAQ = [
   {
     q: "What is a CD early withdrawal penalty?",
-    a: "A CD early withdrawal penalty is a fee banks charge when you withdraw money from a Certificate of Deposit before its maturity date. The penalty is typically expressed as a number of months' worth of interest — usually 3 months for CDs with terms under 12 months, and 6 months for longer terms. Some banks use a flat percentage or a different calculation, so always check your specific CD's terms."
+    a: "A CD early withdrawal penalty is a fee banks charge when you withdraw money from a Certificate of Deposit before its maturity date. The penalty is typically expressed as a number of months' worth of interest — often 6 months before the halfway point of the CD term and 3 months from halfway on, which is the rule this calculator uses for standard penalties. Some banks use a flat percentage or a different calculation, so always check your specific CD's terms."
   },
   {
     q: "How is the penalty calculated?",
@@ -73,7 +73,7 @@ const FAQ = [
   },
   {
     q: "What's the difference between standard and federal penalty types?",
-    a: "Standard penalties are what most banks use: 3 months' interest for CDs under 12 months, 6 months for longer terms. Federal Regulation D used to mandate a minimum 30-day penalty on certain time deposits — though Reg D has been relaxed, some banks still reference it. 'Federal' here represents a 30-day interest penalty. Custom allows you to enter any specific dollar penalty your bank charges."
+    a: "The standard penalty in this calculator is 6 months' interest before the halfway point of the CD term and 3 months from halfway on. Federal Regulation D used to mandate a minimum 30-day penalty on certain time deposits — though Reg D has been relaxed, some banks still reference it. 'Federal' here represents a 30-day interest penalty. Custom allows you to enter any specific dollar penalty your bank charges."
   },
   {
     q: "What is a no-penalty CD?",
